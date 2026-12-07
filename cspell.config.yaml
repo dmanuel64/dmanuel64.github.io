@@ -1,0 +1,16 @@
+version: "0.2"
+language: en
+useGitignore: true
+ignorePaths:
+  - Cargo.lock
+dictionaryDefinitions: []
+dictionaries:
+  - rust
+  - html
+  - css
+  - fonts
+words:
+  - codegen
+  - leptos
+ignoreWords: []
+import: []
