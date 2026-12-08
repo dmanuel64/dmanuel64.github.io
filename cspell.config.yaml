@@ -11,6 +11,8 @@ dictionaries:
   - fonts
 words:
   - codegen
+  - icondata
   - leptos
+  - lucide
 ignoreWords: []
 import: []

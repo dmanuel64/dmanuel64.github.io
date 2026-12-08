@@ -50,3 +50,18 @@ button {
   text-align: center;
   margin: 2rem;
 }
+
+.site {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; // Fallback for older browsers
+  min-height: 100dvh; // Correct height on mobile, where the address bar resizes
+}
+
+.site-main {
+  flex: 1; // Fills the space between header and footer
+  width: 100%;
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
