@@ -1,0 +1,14 @@
+[[course]]
+slug = "cs1300"
+code = "COSC 1300"
+title = "..."
+term = "Spring 2027"
+current = true
+meets = "TR 10:00-11:15, Room ..."
+syllabus = "/assets/courses/cs1300-syllabus.pdf"
+
+[[course.week]]
+week = 1
+start = "2027-01-12"
+topic = "Introduction"
+materials = [{ label = "Slides", url = "..." }]

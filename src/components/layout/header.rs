@@ -42,23 +42,6 @@ pub fn Header(#[prop(optional, into)] page: String) -> impl IntoView {
                                     .set(if is_dark() { ColorMode::Light } else { ColorMode::Dark })
                             }
                         />
-                        <Flex align=FlexAlign::Center>
-                            <Link>
-                                <Icon icon=icondata::SiMailboxdotorg />
-                            </Link>
-                            <Link href="https://github.com/dmanuel64">
-                                <Icon icon=icondata::SiGithub />
-                            </Link>
-                            <Link href="https://www.linkedin.com/in/dylan-manuel-661642169">
-                                <Icon icon=icondata::BsLinkedin />
-                            </Link>
-                            <Link>
-                                <Icon icon=icondata::SiOrcid />
-                            </Link>
-                            <Link>
-                                <Icon icon=icondata::SiGooglescholar />
-                            </Link>
-                        </Flex>
                     </Flex>
                 </Flex>
             </LayoutHeader>

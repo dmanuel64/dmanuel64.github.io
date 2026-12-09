@@ -1,0 +1,22 @@
+title = "Adjunct Instructor, Computer Science"
+email = "unknown@example.com"
+bio = """
+Information here
+"""
+
+[[education]]
+degree = "M.S. Computer Science"
+school = "The University of Texas at San Antonio"
+year = 2025
+note = "Research: AI/LLMs for cybersecurity"
+
+[[experience]]
+role = "Cyber Software Engineer"
+org = "Northrop Grumman"
+start = "2020"
+end = "2022"
+bullets = ["Reverse engineering ..."]
+
+[[certification]]
+name = "Security+"
+issuer = "CompTIA"

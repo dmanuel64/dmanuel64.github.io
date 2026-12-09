@@ -1,0 +1,13 @@
+[[project]]
+name = "CodableLLM"
+description = "..."
+tags = ["Python", "LLMs", "Binary Analysis"]
+repo = "https://github.com/..."
+package = "https://pypi.org/project/codablellm/"
+featured = true
+
+[[project]]
+name = "Chatterbox-rs"
+description = "..."
+tags = ["Rust", "Speech"]
+repo = "https://github.com/..."

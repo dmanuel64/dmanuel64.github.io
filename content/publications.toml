@@ -1,0 +1,11 @@
+[[pub]]
+title = "..."
+authors = ["Dylan Manuel", "..."]
+venue = "IEEE EuroS&P"
+year = 2025
+tags = ["LLMs", "Security", "Binary Analysis"]
+selected = true
+pdf = "/assets/papers/....pdf"
+code = "https://github.com/..."
+bibtex = """@inproceedings{...}"""
+abstract = "..."
